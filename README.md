@@ -65,4 +65,4 @@ Civil and Environmental Engineering | Water Resources Engineering
 
 ![Rostock Urban Stormwater Screening](rostock_stormwater_map.png)
 
-[View the full-resolution PDF map](Rostock_Urban_Stormwater_Screening.pdf)
+[View the full-resolution PDF map](Rostock Urban Stromwater Screening.pdf)
