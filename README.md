@@ -63,4 +63,4 @@ Civil and Environmental Engineering | Water Resources Engineering
 
 ## Project Map
 
-![Rostock Urban Stormwater Screening](Rostock_stormwater_map.png)
+![Rostock Urban Stormwater Screening](rostock_stormwater_map.png)
