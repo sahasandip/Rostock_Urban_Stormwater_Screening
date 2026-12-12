@@ -54,9 +54,3 @@ This is a preliminary GIS-based screening study, not a validated flood-risk or h
 The analysis does not simulate rainfall, drainage-network capacity, surface-water flow or flood depths. OpenStreetMap land-use categories are used as approximate land-cover indicators and do not provide measured surface impermeability.
 
 Further investigation using rainfall data, drainage infrastructure information and hydraulic modelling would be required for a comprehensive assessment.
-
-## Author
-
-Civil and Environmental Engineering | Water Resources Engineering
-
-**Software:** QGIS
