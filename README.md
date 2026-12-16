@@ -1,55 +1,74 @@
-GIS-based urban stormwater susceptibility screening in Rostock, Germany, using QGIS and spatial analysis.
+GIS-basierte Analyse der Überflutungsempfindlichkeit urbaner Gebiete in Rostock, Deutschland, mithilfe von QGIS und räumlichen Analysen
 
-## Project Overview
+Projektübersicht
 
-This project applies Geographic Information Systems (GIS) techniques to screen for potential stormwater-susceptible locations in Rostock, Germany.
+In diesem Projekt werden Geoinformationssysteme (GIS) eingesetzt, um potenziell gegenüber Starkregen und urbanem Oberflächenabfluss empfindliche Bereiche in Rostock, Deutschland, zu identifizieren.
 
-The analysis combines digital elevation data and urban land-use information to identify areas where low-elevation terrain overlaps with urbanised land.
+Die Analyse kombiniert digitale Geländedaten und Informationen zur städtischen Landnutzung, um Bereiche zu identifizieren, in denen tiefer gelegene Geländebereiche mit urbanisierten Flächen überlappen.
 
-The project was developed using QGIS and demonstrates the application of spatial data processing and geospatial analysis to urban water management.
+Das Projekt wurde mit QGIS durchgeführt und demonstriert die Anwendung von Geodatenverarbeitung und räumlichen Analysen im Bereich des urbanen Wassermanagements.
 
-## Objectives
+Projektziele
 
-- Analyse urban terrain using a Digital Elevation Model (DEM).
-- Classify elevation and terrain characteristics.
-- Categorise land use into permeable, urbanised and other land-use types.
-- Identify overlaps between low-elevation terrain and urbanised areas.
-- Produce thematic maps to support preliminary urban stormwater assessment.
+Analyse des Stadtgebiets anhand eines Digitalen Geländemodells (DGM).
 
-## Data Sources
+Klassifizierung von Höhenlagen und Geländeeigenschaften.
 
-- **Elevation:** DGM5 elevation data from the Mecklenburg-Vorpommern geodata service.
-- **Land use:** Geofabrik OpenStreetMap data.
-- **Municipal boundary:** Rostock municipal boundary WFS service.
+Kategorisierung der Landnutzung in durchlässige, urbanisierte und sonstige Flächentypen.
 
-## Methodology
+Identifizierung von Überlagerungen zwischen tiefer gelegenen Geländebereichen und urbanisierten Flächen.
 
-1. Acquired and processed elevation and vector datasets.
-2. Extracted relevant spatial features within the Rostock municipal boundary.
-3. Classified elevation into five elevation classes.
-4. Derived terrain information, including slope and hillshade.
-5. Categorised land-use polygons into permeable, urbanised and other classes.
-6. Identified low-elevation areas and converted the selected raster areas into vector polygons.
-7. Applied spatial intersection to identify overlaps between urbanised land-use areas and low-elevation terrain.
-8. Prepared a thematic map using the QGIS Print Layout.
+Erstellung thematischer Karten zur Unterstützung einer ersten Bewertung des urbanen Regenwassermanagements.
 
-## Tools and Skills
+Datenquellen
 
-- QGIS
-- Raster processing and classification
-- Digital Elevation Model (DEM) analysis
-- Vector overlay and intersection
-- Spatial data management
-- Thematic cartography
-- Urban water and stormwater management
+Höhendaten: DGM5-Daten des Geodatenservices Mecklenburg-Vorpommern.
 
-## Key Output
+Landnutzung: OpenStreetMap-Daten von Geofabrik.
 
-The final map highlights potential low-elevation urbanised areas in Rostock. These locations may warrant further investigation in the context of urban stormwater management.
+Stadtgrenze: WFS-Dienst mit der Gemeindegrenze der Hanse- und Universitätsstadt Rostock.
 
-## Limitations
+Methodik
 
-This is a preliminary GIS-based screening study, not a validated flood-risk or hydraulic modelling assessment.
+Beschaffung und Aufbereitung von Höhen- und Vektordaten.
+
+Extraktion relevanter räumlicher Daten innerhalb der Rostocker Stadtgrenze.
+
+Klassifizierung der Höhenlagen in fünf Höhenklassen.
+
+Ableitung von Geländeinformationen, einschließlich Hangneigung und Schummerung (Hillshade).
+
+Kategorisierung der Landnutzungsflächen in durchlässige, urbanisierte und sonstige Flächen.
+
+Identifizierung tiefer gelegener Bereiche und Umwandlung der ausgewählten Rasterflächen in Vektorpolygone.
+
+Durchführung einer räumlichen Verschneidung (Intersection), um Überlagerungen zwischen urbanisierten Flächen und tiefer gelegenen Geländebereichen zu identifizieren.
+
+Erstellung einer thematischen Karte mit dem QGIS-Drucklayout.
+
+Eingesetzte Werkzeuge und Kompetenzen
+
+QGIS
+
+Rasterdatenverarbeitung und -klassifizierung
+
+Analyse Digitaler Geländemodelle (DGM)
+
+Vektorüberlagerung und räumliche Verschneidung
+
+Geodatenmanagement
+
+Thematische Kartografie
+
+Urbanes Wasser- und Regenwassermanagement
+
+Wesentliche Ergebnisse
+
+Die erstellte thematische Karte stellt potenziell tiefer gelegene, urbanisierte Bereiche in Rostock dar. Diese Standorte können als Grundlage für weiterführende Untersuchungen im Bereich des urbanen Regenwassermanagements dienen.
+
+Einschränkungen
+
+Bei diesem Projekt handelt es sich um eine GIS-basierte Voruntersuchung. Es wurde keine validierte Überflutungsrisikoanalyse oder hydraulische Modellierung durchgeführt.
 
 The analysis does not simulate rainfall, drainage-network capacity, surface-water flow or flood depths. OpenStreetMap land-use categories are used as approximate land-cover indicators and do not provide measured surface impermeability.
 
