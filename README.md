@@ -69,7 +69,3 @@ Die erstellte thematische Karte stellt potenziell tiefer gelegene, urbanisierte 
 Einschränkungen
 
 Bei diesem Projekt handelt es sich um eine GIS-basierte Voruntersuchung. Es wurde keine validierte Überflutungsrisikoanalyse oder hydraulische Modellierung durchgeführt.
-
-The analysis does not simulate rainfall, drainage-network capacity, surface-water flow or flood depths. OpenStreetMap land-use categories are used as approximate land-cover indicators and do not provide measured surface impermeability.
-
-Further investigation using rainfall data, drainage infrastructure information and hydraulic modelling would be required for a comprehensive assessment.
